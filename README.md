@@ -46,6 +46,7 @@ section h2{font-size:1.8rem;margin:0 0 8px}
 .table-wrap{overflow-x:auto}
 table{width:100%;border-collapse:collapse;background:var(--surface)}
 th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line)}
+td{color:var(--brand);font-weight:600}
 th{background:var(--brand);color:var(--on-brand)}
 .rewards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
 .rewards div{background:var(--surface);border-top:5px solid var(--accent);padding:20px}
