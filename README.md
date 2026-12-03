@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
